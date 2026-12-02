@@ -22,7 +22,7 @@ Proyecto desarrollado como *Actividad 1* de la asignatura de Computación Cuánt
 | Secuencia | Resultado |
 |---|---|
 | `T T` frente a `S` | ![T T](figures/sim_TT.png) |
-| `S` sobre $|+\rangle$ (llega a $|+i\rangle$, igual que `T T`) | ![S](figures/sim_S.png) |
+| `S` sobre |+\rangle (llega a |+i\rangle, igual que `T T`) | ![S](figures/sim_S.png) |
 | `V V` frente a `X` | ![V V](figures/sim_VV.png) |
 | `X` | ![X](figures/sim_X.png) |
 | `H` sobre un estado por amplitudes | ![H](figures/sim_amp_H.png) |
