@@ -19,21 +19,54 @@ Proyecto desarrollado como *Actividad 1* de la asignatura de Computación Cuánt
 
 ## Ejemplos
 
-| Secuencia | Resultado |
-|---|---|
-| `T T` frente a `S` | ![T T](figures/sim_TT.png) |
-| `S` sobre $|+\rangle$ (llega a $|+i\rangle$, igual que `T T`) | ![S](figures/sim_S.png) |
-| `V V` frente a `X` | ![V V](figures/sim_VV.png) |
-| `X` | ![X](figures/sim_X.png) |
-| `H` sobre un estado por amplitudes | ![H](figures/sim_amp_H.png) |
-| Estado genérico: `S`/`T` conservan *z*, `V`/`X` conservan *x* | ![genérico](figures/sim_estado_generico.png) |
-| Secuencia larga `H S T V X Y Z S† T† V†` | ![larga](figures/sim_larga.png) |
+Capturas del simulador. La línea inferior de cada imagen muestra el estado final y su vector de Bloch; la estela naranja es la trayectoria seguida.
 
-Lo que se comprueba con estos ejemplos:
+**Secuencia H S H S† partiendo de |0⟩ → |−⟩** (imagen de cabecera): el vector recorre |+⟩ → |+i⟩ → |−i⟩ → |−⟩.
 
-- $H\,S\,H\,S^\dagger|0\rangle$ lleva al estado $|-\rangle$.
-- $T^2 = S$ y $V^2 = X$: ambos caminos acaban en el mismo punto de la esfera.
-- Una puerta seguida de su adjunta devuelve el vector al punto de partida.
+**T² = S:** partiendo de |+⟩, aplicar `T` dos veces y aplicar `S` una vez lleva al mismo punto, |+i⟩.
+
+<table>
+  <tr>
+    <th><code>T T</code> sobre |+⟩</th>
+    <th><code>S</code> sobre |+⟩</th>
+  </tr>
+  <tr>
+    <td><img src="figures/sim_TT.png" width="380" alt="T T sobre |+⟩"></td>
+    <td><img src="figures/sim_S.png" width="380" alt="S sobre |+⟩"></td>
+  </tr>
+</table>
+
+**V² = X:** partiendo del mismo estado genérico, `V V` y `X` acaban en el mismo punto de la esfera, Bloch (0.720, −0.604, −0.342).
+
+<table>
+  <tr>
+    <th><code>V V</code></th>
+    <th><code>X</code></th>
+  </tr>
+  <tr>
+    <td><img src="figures/sim_VV.png" width="380" alt="V V sobre un estado genérico"></td>
+    <td><img src="figures/sim_X.png" width="380" alt="X sobre un estado genérico"></td>
+  </tr>
+</table>
+
+**Estado inicial por amplitudes y secuencias largas:**
+
+<table>
+  <tr>
+    <th>Estado inicial |0⟩</th>
+    <th><code>H</code> sobre un estado definido por amplitudes</th>
+    <th>Secuencia larga de varias puertas</th>
+  </tr>
+  <tr>
+    <td><img src="figures/sim_estado_generico.png" width="260" alt="Estado inicial |0⟩"></td>
+    <td><img src="figures/sim_amp_H.png" width="260" alt="H sobre un estado definido por amplitudes"></td>
+    <td><img src="figures/sim_larga.png" width="260" alt="Secuencia larga de puertas"></td>
+  </tr>
+</table>
+
+Con el simulador también se pueden comprobar las demás propiedades del enunciado:
+
+- Una puerta seguida de su adjunta (`S S†`, `T T†`, `V V†`) devuelve el vector al punto de partida.
 - Las rotaciones en torno a *z* (`S`, `T`) conservan la altura *z*; las rotaciones en torno a *x* (`V`, `X`) conservan la componente *x*.
 
 ## Estructura
