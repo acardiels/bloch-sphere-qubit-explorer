@@ -1,0 +1,23 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+.qc/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+._*
+
+# Editor
+.vscode/
+
+# Credenciales (p. ej. tokens de IBM Quantum)
+.env
+.env.local
